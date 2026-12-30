@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# HOLO runtime data (brain checkpoints, personal memory, chats, datasets)
+myai_data/
+*.pt
+*.pth
+*.ckpt
+holo_brain*.pt
+brain_backup/
+body/
+.datasets_cache/
+.env
+
+# Notebook / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

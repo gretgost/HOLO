@@ -1,0 +1,10 @@
+# HOLO runs best on Google Colab (torch is preinstalled there).
+# These are the free, non-AI packages used by the assistant and UI:
+gradio>=5.0,<6
+ddgs
+trafilatura
+rapidfuzz
+requests
+beautifulsoup4
+pypdf
+fpdf2
